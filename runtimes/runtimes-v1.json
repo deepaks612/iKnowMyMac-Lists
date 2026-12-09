@@ -1,7 +1,7 @@
 {
  "format": 1,
  "kind": "runtimes",
- "generated": "2026-11-19T06:00:00Z",
+ "generated": "2026-12-09T16:45:00Z",
  "runtimes": [
   {
    "id": "node",
@@ -376,6 +376,25 @@
    "source": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases"
   },
   {
+   "id": "node-2026-12-09",
+   "runtime": "node",
+   "date": "2026-12-09",
+   "severity": "high",
+   "title": "Node.js December 2026 security release",
+   "fixed": {
+    "26": "26.15.0",
+    "24": "24.24.0",
+    "22": "22.24.0"
+   },
+   "cves": [
+    "CVE-2026-143941",
+    "CVE-2026-143942",
+    "CVE-2026-143943",
+    "CVE-2026-143948"
+   ],
+   "source": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+  },
+  {
    "id": "php-2026-10-21",
    "runtime": "php",
    "date": "2026-10-21",
@@ -704,6 +723,20 @@
    },
    "source": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
    "learnMore": "https://iknowmymac.com/guides/nodejs-november-2026-security-release-mac"
+  },
+  {
+   "id": "node-2026-12",
+   "title": "Node.js December security release",
+   "date": "2026-12-09",
+   "severity": "high",
+   "summary": "Seventeen fixes, four of them high: an HTTP/2 server a remote client can crash, TLS client certificate and IPv6 hostname checks that can be fooled, and a public key that can freeze the app reading it.",
+   "covers": {
+    "releases": [
+     "node-2026-12-09"
+    ]
+   },
+   "source": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+   "learnMore": "https://iknowmymac.com/guides/nodejs-december-2026-security-release-mac"
   }
  ],
  "incidents2": [
